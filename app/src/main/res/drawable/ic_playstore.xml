@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/m3_icon_bg"
+        android:pathData="M54,4A50,50 0,1 1,53.99 4Z" />
+    <group android:translateX="28" android:translateY="28" android:scaleX="2.16" android:scaleY="2.16">
+        <path
+            android:fillColor="@color/m3_icon_fg"
+            android:pathData="M3,20.5v-17c0,-0.59 0.34,-1.11 0.84,-1.35L13.69,12l-9.85,9.85c-0.5,-0.25 -0.84,-0.76 -0.84,-1.35zm13.81,-5.38L6.05,21.34l8.49,-8.49 2.27,2.27zm3.35,-4.31c0.34,0.27 0.59,0.69 0.59,1.19s-0.22,0.9 -0.57,1.18l-2.29,1.32 -2.5,-2.5 2.5,-2.5 2.27,1.31zM6.05,2.66l10.76,6.22 -2.27,2.27 -8.49,-8.49z" />
+    </group>
+</vector>

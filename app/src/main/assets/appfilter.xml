@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <iconback img1="iconback_m3" />
+    <iconmask img1="iconmask_m3" />
+    <iconupon img1="iconupon_m3" />
+    <scale factor="0.62" />
+
+    <item component="ComponentInfo{com.google.android.dialer/}" drawable="ic_phone" />
+    <item component="ComponentInfo{com.samsung.android.dialer/}" drawable="ic_phone" />
+    <item component="ComponentInfo{com.android.dialer/}" drawable="ic_phone" />
+    <item component="ComponentInfo{com.google.android.apps.messaging/}" drawable="ic_messages" />
+    <item component="ComponentInfo{com.samsung.android.messaging/}" drawable="ic_messages" />
+    <item component="ComponentInfo{com.android.mms/}" drawable="ic_messages" />
+    <item component="ComponentInfo{com.google.android.contacts/}" drawable="ic_contacts" />
+    <item component="ComponentInfo{com.samsung.android.app.contacts/}" drawable="ic_contacts" />
+    <item component="ComponentInfo{com.android.contacts/}" drawable="ic_contacts" />
+    <item component="ComponentInfo{com.sec.android.app.camera/}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.google.android.GoogleCamera/}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.android.camera2/}" drawable="ic_camera" />
+    <item component="ComponentInfo{com.sec.android.gallery3d/}" drawable="ic_gallery" />
+    <item component="ComponentInfo{com.google.android.apps.photos/}" drawable="ic_gallery" />
+    <item component="ComponentInfo{com.android.settings/}" drawable="ic_settings" />
+    <item component="ComponentInfo{com.google.android.deskclock/}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.sec.android.app.clockpackage/}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.android.deskclock/}" drawable="ic_clock" />
+    <item component="ComponentInfo{com.google.android.calendar/}" drawable="ic_calendar" />
+    <item component="ComponentInfo{com.samsung.android.calendar/}" drawable="ic_calendar" />
+    <item component="ComponentInfo{com.google.android.calculator/}" drawable="ic_calculator" />
+    <item component="ComponentInfo{com.sec.android.app.popupcalculator/}" drawable="ic_calculator" />
+    <item component="ComponentInfo{com.google.android.apps.nbu.files/}" drawable="ic_files" />
+    <item component="ComponentInfo{com.sec.android.app.myfiles/}" drawable="ic_files" />
+    <item component="ComponentInfo{com.android.documentsui/}" drawable="ic_files" />
+    <item component="ComponentInfo{com.android.vending/}" drawable="ic_playstore" />
+    <item component="ComponentInfo{com.google.android.gm/}" drawable="ic_gmail" />
+    <item component="ComponentInfo{com.google.android.apps.maps/}" drawable="ic_maps" />
+    <item component="ComponentInfo{com.google.android.youtube/}" drawable="ic_youtube" />
+    <item component="ComponentInfo{app.revanced.android.youtube/}" drawable="ic_youtube" />
+    <item component="ComponentInfo{com.brave.browser/}" drawable="ic_brave" />
+    <item component="ComponentInfo{com.brave.browser_nightly/}" drawable="ic_brave" />
+    <item component="ComponentInfo{com.android.chrome/}" drawable="ic_chrome" />
+    <item component="ComponentInfo{com.sec.android.app.sbrowser/}" drawable="ic_chrome" />
+    <item component="ComponentInfo{org.mozilla.firefox/}" drawable="ic_chrome" />
+    <item component="ComponentInfo{com.whatsapp/}" drawable="ic_whatsapp" />
+    <item component="ComponentInfo{com.whatsapp.w4b/}" drawable="ic_whatsapp" />
+    <item component="ComponentInfo{com.instagram.android/}" drawable="ic_instagram" />
+    <item component="ComponentInfo{org.telegram.messenger/}" drawable="ic_telegram" />
+    <item component="ComponentInfo{org.thunderdog.challegram/}" drawable="ic_telegram" />
+    <item component="ComponentInfo{com.spotify.music/}" drawable="ic_spotify" />
+    <item component="ComponentInfo{com.termux/}" drawable="ic_termux" />
+    <item component="ComponentInfo{com.github.android/}" drawable="ic_github" />
+    <item component="ComponentInfo{com.google.android.apps.bard/}" drawable="ic_gemini" />
+    <item component="ComponentInfo{com.samsung.android.app.notes/}" drawable="ic_notes" />
+    <item component="ComponentInfo{com.google.android.keep/}" drawable="ic_notes" />
+    <item component="ComponentInfo{im.molly.app/}" drawable="ic_molly" />
+    <item component="ComponentInfo{org.thoughtcrime.securesms/}" drawable="ic_molly" />
+    <item component="ComponentInfo{moe.shizuku.privileged.api/}" drawable="ic_shizuku" />
+    <item component="ComponentInfo{in.sunilpaulmathew.ashell/}" drawable="ic_ashell" />
+    <item component="ComponentInfo{app.lawnchair/}" drawable="ic_lawnchair" />
+    <item component="ComponentInfo{app.lawnchair.nightly/}" drawable="ic_lawnchair" />
+    <item component="ComponentInfo{app.lawnchair.play/}" drawable="ic_lawnchair" />
+    <item component="ComponentInfo{com.pulsem3.launcher3remix/}" drawable="ic_launcher3remix" />
+    <item component="ComponentInfo{com.pulsem3.launcher3remix.nightly/}" drawable="ic_launcher3remix" />
+    <item component="ComponentInfo{com.pulsem3.launcher3remix.play/}" drawable="ic_launcher3remix" />
+    <item component="ComponentInfo{com.pulsem3.widgets/}" drawable="ic_m3widgets" />
+    <item component="ComponentInfo{com.pulsem3.icons/}" drawable="ic_m3icons" />
+    <item component="ComponentInfo{com.discord/}" drawable="ic_discord" />
+    <item component="ComponentInfo{com.reddit.frontpage/}" drawable="ic_reddit" />
+    <item component="ComponentInfo{com.google.android.apps.docs/}" drawable="ic_drive" />
+    <item component="ComponentInfo{com.google.android.apps.youtube.music/}" drawable="ic_music" />
+    <item component="ComponentInfo{com.sec.android.app.music/}" drawable="ic_music" />
+    <item component="ComponentInfo{com.sec.android.daemonapp/}" drawable="ic_weather" />
+    <item component="ComponentInfo{com.google.android.apps.weather/}" drawable="ic_weather" />
+</resources>

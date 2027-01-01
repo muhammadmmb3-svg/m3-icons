@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="m3_bg">#FF11131A</color>
+    <color name="m3_surface">#FF1B1F2A</color>
+    <color name="m3_icon_bg">#FF2A2640</color>
+    <color name="m3_icon_fg">#FFD0BCFF</color>
+    <color name="m3_accent">#FF6750A4</color>
+    <color name="m3_text">#FFE6E1E5</color>
+    <color name="m3_text_dim">#FFB0A7BE</color>
+</resources>

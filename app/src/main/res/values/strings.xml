@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">M3 Icons</string>
+    <string name="subtitle">Pure flat 2D Material You icons with real-time fallback masking for unmapped apps.</string>
+</resources>
